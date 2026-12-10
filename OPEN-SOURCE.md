@@ -49,15 +49,6 @@ Merged by `Aursen`, `mcintyre94`, `buffalojoec`, `dev-jodee`, `bmuddha` and
 | [#1440](https://github.com/Mail-0/Zero/pull/1440) | AI chat example query buttons and hover |
 | [#1316](https://github.com/Mail-0/Zero/pull/1316) | Nizzy sync `utils.ts` fixed for Windows |
 
-### Solix — the universal data bridge for Solana
-[`SolixDB/app`](https://github.com/SolixDB/app) · **5 merged**
-
-Front-end work across [#12](https://github.com/SolixDB/app/pull/12),
-[#13](https://github.com/SolixDB/app/pull/13),
-[#14](https://github.com/SolixDB/app/pull/14),
-[#15](https://github.com/SolixDB/app/pull/15) and
-[#16](https://github.com/SolixDB/app/pull/16).
-
 ---
 
 ## My own, in the open
