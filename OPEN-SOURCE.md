@@ -3,7 +3,7 @@
 Pull requests I have opened on repositories I neither own nor work for, with
 their state on GitHub. Every number here is what the API returns.
 
-**Six merged into Solana infrastructure since 30 November 2026.**
+**Nine merged since 30 November 2026, across eight repositories.**
 
 ---
 
@@ -23,11 +23,27 @@ Six fixes, six repositories, all merged by a maintainer of that repository.
 Merged by `Aursen`, `mcintyre94`, `buffalojoec`, `dev-jodee`, `bmuddha` and
 `samkim-crypto` respectively.
 
+## Rust, beyond Solana
+
+Three more, all merged on 16 December.
+
+| Merged | PR | What it fixed |
+|---|---|---|
+| 16 Dec | [`apache/arrow-rs#12570`](https://github.com/apache/arrow-rs/pull/12570) | Parquet reported Duration column statistics as unknown, so no engine could prune row groups on them. |
+| 16 Dec | [`nyx-space/hifitime#554`](https://github.com/nyx-space/hifitime/pull/554) | `Format::parse` stopped at a trailing `Z` before parsing the token in front of it, so `RFC3339.parse("2018-02-13T23:08:32Z")` returned `23:08:00` and silently lost the seconds. |
+| 16 Dec | [`nyx-space/hifitime#556`](https://github.com/nyx-space/hifitime/pull/556) | The same parser dropped a one-character token at the end of the input, so `"2015-02-07T11:22:3"` lost its seconds and `"2015-02-7"` failed as an invalid date rather than parsing. |
+
+Merged by `alamb` on arrow-rs and `ChristopherRabotin` on both hifitime fixes.
+[#551](https://github.com/nyx-space/hifitime/issues/551) was somebody else's
+report, which I reproduced before writing anything;
+[#555](https://github.com/nyx-space/hifitime/issues/555) is a second bug I found
+during that reproduction and filed separately, because the cause was different.
+One report, two fixes.
+
 ## Open
 
 | PR | |
 |---|---|
-| [`apache/arrow-rs#12570`](https://github.com/apache/arrow-rs/pull/12570) | Parquet reported Duration column statistics as unknown, so no engine could prune row groups on them. |
 | [`quinn-rs/quinn#3076`](https://github.com/quinn-rs/quinn/pull/3076) | Constrain QUIC MTU discovery by the local interface MTU. |
 | [`solana-foundation/surfpool#993`](https://github.com/solana-foundation/surfpool/pull/993) | Report the stake minimum delegation the way Agave does, from the feature set. |
 | [`calcom/cal.diy#22162`](https://github.com/calcom/cal.diy/pull/22162) | Timezone normalisation. |
